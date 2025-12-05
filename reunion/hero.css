@@ -1,0 +1,243 @@
+/* General Page Styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+/* Form Container */
+h1 {
+    text-align: center;
+    color: #333;
+    margin-top: 40px;
+    font-size: 2.5rem;
+}
+
+/* Form Styling */
+form {
+    width: 90%;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Label Styling */
+label {
+    font-size: 1.2rem;
+    color: #555;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* Select Dropdown Styling */
+select {
+    width: 100%;
+    padding: 10px;
+    font-size: 1rem;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    margin-bottom: 20px;
+    background-color: #fafafa;
+    cursor: pointer;
+}
+
+select:disabled {
+    background-color: #e0e0e0;
+    cursor: not-allowed;
+}
+
+/* Button Styling */
+button {
+    padding: 12px 20px;
+    font-size: 1.2rem;
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background-color 0.3s ease;
+}
+
+button:disabled {
+    background-color: #ccc;
+    cursor: not-allowed;
+}
+
+button:hover {
+    background-color: #388E3C;
+}
+
+/* Logout Link */
+a {
+    display: inline-block;
+    margin-top: 20px;
+    text-decoration: none;
+    color: #4CAF50;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Results Section */
+#results {
+    margin-top: 30px;
+    font-size: 1.2rem;
+    color: #555;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 768px) {
+    form {
+        width: 95%;
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 2rem;
+    }
+}
+/* Results Section Styling */
+#results {
+    margin-top: 30px;
+    font-size: 1.2rem;
+    color: #555;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    text-align: center;
+}
+
+/* User List Styling */
+ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+ul li {
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+    width: 80%;  /* Makes the list items take up a portion of the width */
+    max-width: 500px;  /* Optional: ensures the list items do not get too wide */
+}
+
+/* Hover Effect for User List */
+ul li:hover {
+    background-color: #e8f5e9;
+    transform: translateY(-2px);
+}
+
+/* User Information Styling */
+ul li span {
+    font-weight: bold;
+    color: #333;
+}
+
+ul li .email, ul li .phone {
+    color: #666;
+    font-size: 0.9rem;
+}
+
+/* Responsive Design for User List */
+@media (max-width: 768px) {
+    #results {
+        font-size: 1rem;
+    }
+
+    ul li {
+        padding: 8px;
+        width: 90%;  /* Adjust the width on smaller screens */
+    }
+}
+ul li {
+    display: flex;
+    align-items: center;
+    background-color: #f9f9f9;
+    border: 1px solid #ddd;
+    margin: 5px 0;
+    padding: 10px;
+    border-radius: 5px;
+    width: 80%;
+    max-width: 500px;
+    font-size: 1.2rem;
+}
+
+/* Style for numbering */
+ul li::before {
+    content: counter(list-item) ". ";
+    counter-increment: list-item;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+ul li:hover {
+    background-color: #e8f5e9;
+}
+
+/* Style for each user's box */
+.user-box {
+    display: flex;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    align-items: center;
+    max-width: 600px;
+}
+
+.user-number {
+    font-size: 18px;
+    font-weight: bold;
+    margin-right: 15px;
+    padding: 5px;
+    background-color: #007bff;
+    color: white;
+    border-radius: 50%;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.profile-photo {
+    width: 50px; /* Smaller size for the profile photo */
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-right: 15px;
+}
+
+.user-details {
+    flex-grow: 1;
+}
+
+.user-details p {
+    margin: 5px 0;
+}
+
+/* Optional: Style for the default profile photo */
+.profile-photo {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}

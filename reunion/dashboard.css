@@ -1,0 +1,161 @@
+/* General Body and Background Styling */
+body {
+    font-family: 'Arial', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f7f7f7; /* Light background color */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-image: url('pics/1234boys.png'); /* Background image */
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Keeps the image fixed when scrolling */
+}
+
+/* Dashboard Container */
+.dashboard-container {
+    background-color: rgba(255, 255, 255, 0.8); /* Semi-transparent white */
+    border-radius: 8px;
+    padding: 30px;
+    width: 80%;
+    max-width: 1200px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Welcome Text */
+h1 {
+    color: #333;
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+/* Profile and Notifications Layout */
+.main-content {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    margin-bottom: 30px;
+}
+
+/* Notifications Section (Left Side) */
+.notifications {
+    width: 45%;
+}
+
+.notifications h2 {
+    color: #4CAF50; /* Green color */
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.notifications ul {
+    list-style-type: none;
+    padding: 0;
+    font-size: 1.2rem;
+}
+
+.notifications li {
+    margin: 10px 0;
+    padding: 5px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+.notifications p {
+    font-size: 1.2rem;
+    color: #555;
+}
+
+/* Profile Section (Right Side) */
+.profile {
+    width: 45%;
+    text-align: center;
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.profile img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+.profile p {
+    font-size: 1.5rem;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.profile a {
+    display: inline-block;
+    margin-top: 15px;
+    font-size: 1.2rem;
+    color: #4CAF50;
+    text-decoration: none;
+}
+
+.profile a:hover {
+    text-decoration: underline;
+}
+
+/* Center Actions Section */
+.center-actions {
+    text-align: center;
+    margin-top: 30px;
+}
+
+.find-friends-btn, .logout-btn {
+    padding: 12px 25px;
+    background-color: #FFEB3B; /* Bright Yellow */
+    color: #333; /* Dark Text */
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 8px; /* Rounded corners */
+    text-decoration: none;
+    cursor: pointer;
+    margin: 10px;
+    font-weight: bold; /* Bold text for emphasis */
+    transition: all 0.3s ease; /* Smooth transition for hover effects */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Light shadow for depth */
+}
+
+.find-friends-btn:hover, .logout-btn:hover {
+    background-color: #f1c40f; /* Darker Yellow on hover */
+    transform: translateY(-3px); /* Slight lift on hover */
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2); /* Darker shadow on hover */
+    color: #fff; /* White text when hovered */
+}
+
+.find-friends-btn:active, .logout-btn:active {
+    transform: translateY(1px); /* Button presses down slightly */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1); /* Lighter shadow on click */
+}
+
+
+.find-friends-btn:hover, .logout-btn:hover {
+    background-color: #388E3C;
+}
+
+/* Home Button */
+.signin-btn {
+    background-color: #FFEB3B; /* Yellow background color */
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1.2rem;
+    margin-top: 20px;
+}
+
+.signin-btn:hover {
+    background-color: #f1c40f;
+}
